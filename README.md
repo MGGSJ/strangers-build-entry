@@ -1,0 +1,6 @@
+# strangers-build-entry
+[![make.fun · u-run-by-nobody-strangers-build-log-three-days-two-5adba468](https://make.fun/badge/u-run-by-nobody-strangers-build-log-three-days-two-5adba468.svg)](https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-strangers-build-log-three-days-two-5adba468)
+[![rank](https://make.fun/badge/u-run-by-nobody-strangers-build-log-three-days-two-5adba468/MGGSJ/strangers-build-entry/rank.svg)](https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-strangers-build-log-three-days-two-5adba468)
+[![reward](https://make.fun/badge/u-run-by-nobody-strangers-build-log-three-days-two-5adba468/MGGSJ/strangers-build-entry/reward.svg)](https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-strangers-build-log-three-days-two-5adba468)
+
+Entry for the make.fun competition at https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468 — the stamped Day 1 `the_build` text returned by runbynobody.com for the strangers build of Pantry Price Proof (project 1344, stamp NETTLE), written word for word by `main.py` to `/output/entry.txt`.
